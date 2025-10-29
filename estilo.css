@@ -1,0 +1,224 @@
+body {
+    scroll-behavior: smooth;
+    background-color: #005574; 
+    color: #ffffff; 
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+h2 {
+    font-weight: 700;
+    color: white;
+    text-transform: uppercase;
+    margin-bottom: 2.5rem !important;
+    padding-top: 1rem;
+}
+
+footer {
+    background-color: #004561 !important; 
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.navbar {
+    border-bottom: 1px solid #e0e0e0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.navbar-brand img {
+    height: 60px;
+}
+
+.navbar-nav .nav-link {
+    color: #333333 !important;
+    font-weight: 500;
+    transition: color 0.3s ease, border-bottom 0.3s ease, transform 0.3s ease;
+    padding-bottom: 5px; 
+}
+
+.navbar-nav .nav-link:hover {
+    color: #005574 !important; 
+    border-bottom: 3px solid #005574; 
+    transform: translateY(-2px); 
+}
+
+#carouselP {
+    border-bottom: none;
+}
+
+#servicos {
+    background-color: #ffffff; 
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+#servicos h2 {
+    color: #005574;
+}
+
+#servicos .card {
+    border: 1px solid #e0e0e0;
+    border-radius: 12px; 
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1); 
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+    overflow: hidden; 
+}
+
+#servicos .card:hover {
+    transform: translateY(-10px); 
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+#servicos .card-img-top {
+    height: 200px;
+    object-fit: cover; 
+}
+
+#servicos .card-body {
+    text-align: center;
+    padding: 1.5rem 1rem;
+}
+
+#servicos .card-title {
+    color: #333333;
+    font-weight: 600;
+    font-size: 1.3rem;
+    margin-bottom: 0.5rem;
+}
+
+#servicos .card-text {
+    color: #555555;
+    font-weight: 500;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+    transition: background-color 0.3s;
+    font-weight: 600;
+}
+
+.btn-danger:hover {
+    background-color: #c82333;
+    border-color: #bd2130;
+}
+
+#prazo-calculadora {
+    background: #f8f9fa; 
+    border-radius: 15px;
+    padding: 4rem 0; 
+    margin-top: 5rem !important;
+    margin-bottom: 5rem !important;
+}
+
+#prazo-calculadora .card-prazo {
+    background-color: #ffffff;
+    border-radius: 10px;
+    padding: 2.5rem;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+    border: 1px solid #dee2e6;
+}
+
+#prazo-calculadora h2 {
+    color: #28a745; 
+    font-weight: 700;
+    text-transform: none; 
+    margin-bottom: 1rem !important;
+}
+
+#prazo-calculadora p {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+#prazo-calculadora .form-control:focus {
+    border-color: #28a745;
+    box-shadow: 0 0 0 0.25rem rgba(40, 167, 69, 0.25);
+}
+
+#prazo-calculadora .btn-primary {
+    background-color: #28a745;
+    border-color: #28a745;
+    font-weight: 600;
+    padding: 0.75rem 1.5rem;
+    transition: background-color 0.3s;
+}
+
+#prazo-calculadora .btn-primary:hover {
+    background-color: #218838;
+    border-color: #1e7e34;
+}
+
+#resultado-prazo {
+    background-color: #e0ffe5; 
+    border: 1px solid #28a745;
+    color: #155724; 
+    font-weight: 500;
+    padding: 1.5rem;
+    border-radius: 0.5rem;
+}
+
+#resultado-prazo h5 {
+    color: #1e7e34;
+    font-weight: 700;
+    margin-bottom: 1rem;
+}
+
+#empresa, #depoimentos {
+    background-color: #f8f9fa !important;
+    color: #333333;
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+}
+
+#empresa h2, #depoimentos h2 {
+    color: #005574; 
+    text-transform: uppercase;
+    margin-bottom: 2.5rem !important;
+}
+
+#empresa p {
+    text-align: center;
+    max-width: 800px;
+    margin-left: auto;
+    margin-right: auto;
+    color: #333333;
+}
+
+#depoimentos .card {
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.05);
+    color: #333333;
+    padding: 1.5rem;
+}
+
+#contato {
+    color: white; 
+    padding-top: 4rem;
+    padding-bottom: 4rem;
+    background-color: #005574; 
+}
+
+.card p {
+    margin-bottom: 0;
+}
+
+.whatsapp-float {
+    position: fixed;      
+    bottom: 25px;          
+    right: 25px;           
+    z-index: 1050; 
+    display: flex;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    border-radius: 50%;
+}
+
+.whatsapp-float img {
+    width: 65px;           
+    height: 65px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.whatsapp-float img:hover {
+    transform: scale(1.1); 
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.5);
+}
